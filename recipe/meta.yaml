@@ -1,5 +1,5 @@
 {% set name = "pybind11-stubgen" %}
-{% set version = "3.0.0" %}
+{% set version = "3.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/sizmailov/pybind11-stubgen/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 90a5a414a3121428cc25c97dc63b8f4b195952d431475408db4a64d257cf1e4d
+  sha256: 7a01d8994a04d17fa23d585b4f0ddfd6ec7b531e5fe71799cf5014c2fd0c128d
 
 build:
   number: 0
